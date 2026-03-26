@@ -1,3 +1,10 @@
+Choose `"Hello World Example"` and then `"workers"` and then `"JavaScript"` after running the npm create command
+
+```
+npm create cloudflare@latest test-auth
+cd test-auth
+```
+
 ```
 npx wrangler login
 ```
